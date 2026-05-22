@@ -1,0 +1,119 @@
+TipoPlatillo,Nombre,Precio,Categoria
+Entrada,Calamares a las brasas,410.00,
+Entrada,Tártara de Atún,480.00,
+Entrada,Crab Cake,510.00,
+Entrada,Cremoso de Queso Feta,410.00,
+Entrada,Pulpos Baby de Indonesia,590.00,
+Entrada,Spanakopita,370.00,
+Entrada,Tacos de Langosta,790.00,
+Plato Fuerte,Rojo de Pulpo,440.00,Ceviches
+Plato Fuerte,Amarillo de Hamachi,580.00,Ceviches
+Plato Fuerte,Negro de Róbalo,400.00,Ceviches
+Plato Fuerte,Fish & Chips,790.00,Pescados & Mariscos
+Plato Fuerte,Salmón al Grill,890.00,Pescados & Mariscos
+Plato Fuerte,Ensalada de Betabel,370.00,Ensaladas
+Plato Fuerte,Burrata Italiana,470.00,Ensaladas
+Plato Fuerte,Ensalada de Manzana y Queso de Cabra,310.00,Ensaladas
+Plato Fuerte,Risotto de Mariscos Al Limón,680.00,Arroces & Pastas
+Plato Fuerte,Spaghetti a la Norma,410.00,Arroces & Pastas
+Plato Fuerte,Spaghetti del Mar,550.00,Arroces & Pastas
+Plato Fuerte,USDA Prime - New York,1470.00,Steaks & More
+Plato Fuerte,USDA Prime - Rib Eye,1420.00,Steaks & More
+Plato Fuerte,USDA Prime - Filete,1420.00,Steaks & More
+Plato Fuerte,USDA Prime - Filete Petit,1210.00,Steaks & More
+Plato Fuerte,Rack de Cordero,1000.00,Steaks & More
+Plato Fuerte,Pollo Orgánico,790.00,Steaks & More
+Plato Fuerte,Futomaki,440.00,Maki Rolls
+Plato Fuerte,Pulpo & Aguacate,360.00,Maki Rolls
+Plato Fuerte,Salmón & Queso de Cabra,410.00,Maki Rolls
+Plato Fuerte,Camarón Crujiente,440.00,Maki Rolls
+Plato Fuerte,Hongos al Grill,290.00,Maki Rolls
+Plato Fuerte,Crab & Shrimp,440.00,Maki Rolls
+Plato Fuerte,Tataki de Res y Ponzu,450.00,Maki Rolls
+Plato Fuerte,De Res,590.00,Hamburguesas & Sides
+Plato Fuerte,Portobello,380.00,Hamburguesas & Sides
+Plato Fuerte,De Atún,620.00,Hamburguesas & Sides
+Plato Fuerte,Vegetales a la Parrilla,340.00,Hamburguesas & Sides
+Plato Fuerte,Puré de Papa al Jengibre,260.00,Hamburguesas & Sides
+Bebida,Tantra Citrus,400.00,Signature Cocktails
+Bebida,Zen Infussion,400.00,Signature Cocktails
+Bebida,Gurú Vibes,400.00,Signature Cocktails
+Bebida,Tao Te King,400.00,Signature Cocktails
+Bebida,Kundalini,400.00,Signature Cocktails
+Bebida,Gin Mai,400.00,Signature Cocktails
+Bebida,Red Scarlet,400.00,Mixologist Creations
+Bebida,Caribbean Goose,400.00,Mixologist Creations
+Bebida,Citrus Uluwuatu,400.00,Mixologist Creations
+Bebida,King Midas,400.00,Mixologist Creations
+Bebida,Innocents,270.00,
+Bebida,Stella Artois,150.00,Cervezas
+Bebida,Negra Modelo,150.00,Cervezas
+Bebida,Modelo Especial,150.00,Cervezas
+Bebida,Budlight,150.00,Cervezas
+Bebida,Pacifico,150.00,Cervezas
+Bebida,Tulum,150.00,Cervezas
+Bebida,Corona,150.00,Cervezas
+Bebida,Victoria,150.00,Cervezas
+Bebida,Michellob Ultra,150.00,Cervezas
+Bebida,Michellob Hard Seltzer,150.00,Cervezas
+Bebida,Forest,470.00,Mixología Gin & Tonic
+Bebida,Mediterraneo,470.00,Mixología Gin & Tonic
+Bebida,London Park,470.00,Mixología Gin & Tonic
+Bebida,Dolce Malfy,470.00,Mixología Gin & Tonic
+Bebida,Beefeater,340.00,Ginebras
+Bebida,Beefeater 24,450.00,Ginebras
+Bebida,Beefeater Blackberry,270.00,Ginebras
+Bebida,Beefeater Pink,270.00,Ginebras
+Bebida,Bombay Sapphire,390.00,Ginebras
+Bebida,Brockmans Intensely Smooth,550.00,Ginebras
+Bebida,Hendrik's,510.00,Ginebras
+Bebida,Monkey 47,810.00,Ginebras
+Bebida,Monkey 47 Sloe,580.00,Ginebras
+Bebida,Puerto de Indias BlackBerry,160.00,Ginebras
+Bebida,Puerto de Indias Guadalquivir,160.00,Ginebras
+Bebida,Puerto de Indias Strawberry,160.00,Ginebras
+Bebida,Puerto de Indias Sweet Melon,160.00,Ginebras
+Bebida,Tanqueray Ten,490.00,Ginebras
+Bebida,The Botanist,340.00,Ginebras
+Bebida,The London,500.00,Ginebras
+Bebida,Fever Tree,120.00,Agua Quina
+Bebida,Fever Tree Light,120.00,Agua Quina
+Bebida,Seventeen,120.00,Agua Quina
+Bebida,Fentimans,120.00,Agua Quina
+Postre,Mousse de Tres Chocolates,340.00,
+Postre,Brochetas de Cheesecake Tempura,260.00,
+Postre,Tiramisú Cheesecake,410.00,
+Postre,Brownie Cheesecake,410.00,
+Postre,Crumble de Manzana,440.00,
+Postre,Plato de Frutas,290.00,
+Postre,Helados,220.00,
+Postre,Sorbetes,220.00,
+Cafe,Americano,90.00,
+Cafe,Cappuccino,100.00,
+Cafe,Espreso,90.00,
+Cafe,Espresso Cortado,90.00,
+Cafe,Expresso Doble,100.00,
+Cafe,Té Ronnefeldt (1),90.00,
+Cafe,Té Ronnefeldt (2),140.00,
+Carajillo,Clásico,380.00,
+Carajillo,Mazapán,380.00,
+Carajillo,Speculaas,380.00,
+Carajillo,De Olla,380.00,
+Carajillo,De Rosas,380.00,
+Carajillo,Irish,380.00,
+Digestivo,Anís las Cadenas,220.00,
+Digestivo,Amareto Disaronno,290.00,
+Digestivo,Bailey's,230.00,
+Digestivo,Chartreuse Amarillo,460.00,
+Digestivo,Chartreuse Verde,460.00,
+Digestivo,Chinchon Dulce,160.00,
+Digestivo,Chinchon Seco,160.00,
+Digestivo,Fernet Branca,290.00,
+Digestivo,Frangelico,320.00,
+Digestivo,Grand Marnier,380.00,
+Digestivo,Kahlua,160.00,
+Digestivo,Licor 43,270.00,
+Digestivo,Pacharan Zoco,190.00,
+Digestivo,Sambuca Vaccari Blanco,220.00,
+Digestivo,Sambuca Vaccari Negro,230.00,
+Digestivo,Strega,410.00,
